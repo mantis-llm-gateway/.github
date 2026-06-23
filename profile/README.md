@@ -1,4 +1,4 @@
-# Mantis
+# Mantis LLM Gateway
 
 Mantis is an open-source, self-hosted LLM gateway for teams building applications across multiple model targets. It gives client applications one stable chat-completions API while centralizing routing policy, failover behavior, response caching, guardrails, observability, and AWS deployment configuration.
 
